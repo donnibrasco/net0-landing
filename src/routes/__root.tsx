@@ -12,7 +12,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { localBusinessJsonLd } from "../lib/seo";
-import { site } from "../lib/site";
+import { absoluteUrl, site } from "../lib/site";
 
 function NotFoundComponent() {
   return (
@@ -75,33 +75,43 @@ function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Page not found — net0" },
-      { name: "description", content: "That page is not on the net0 site." },
-      { name: "author", content: site.name },
-      { property: "og:site_name", content: site.name },
-      { property: "og:locale", content: site.locale },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-      { "script:ld+json": localBusinessJsonLd() },
-    ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      {
-        rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap",
-      },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-    ],
-  }),
+  head: ({ matches }) => {
+    const notFound = matches.length === 1;
+    const notFoundTitle = "Page not found — net0";
+    const notFoundDescription = "That page is not on the net0 site.";
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        { name: "viewport", content: "width=device-width, initial-scale=1" },
+        { title: notFoundTitle },
+        { name: "description", content: notFoundDescription },
+        { name: "author", content: site.name },
+        { property: "og:site_name", content: site.name },
+        { property: "og:locale", content: site.locale },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
+        ...(notFound
+          ? [
+              { property: "og:title", content: notFoundTitle },
+              { property: "og:description", content: notFoundDescription },
+              { property: "og:image", content: absoluteUrl(site.ogImagePath) },
+              { name: "robots", content: "noindex" },
+            ]
+          : []),
+        { "script:ld+json": localBusinessJsonLd() },
+      ],
+      links: [
+        { rel: "stylesheet", href: appCss },
+        { rel: "preconnect", href: "https://fonts.googleapis.com" },
+        { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+        {
+          rel: "stylesheet",
+          href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@400;500;600&display=swap",
+        },
+        { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      ],
+    };
+  },
   shellComponent: RootShell,
   component: RootComponent,
   notFoundComponent: NotFoundComponent,

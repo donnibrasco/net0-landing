@@ -15,14 +15,15 @@ import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CalgarySolarCompaniesRouteImport } from './routes/calgary-solar-companies'
 import { Route as HeatPumpCalgaryRouteImport } from './routes/heat-pump-calgary'
 import { Route as PermanentChristmasLightsCalgaryRouteImport } from './routes/permanent-christmas-lights-calgary'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SolarPanelCostCalgaryRouteImport } from './routes/solar-panel-cost-calgary'
 import { Route as SolarPanelInstallationCalgaryRouteImport } from './routes/solar-panel-installation-calgary'
 import { Route as SolarPanelsCalgaryRouteImport } from './routes/solar-panels-calgary'
 import { Route as SprayFoamInsulationCalgaryRouteImport } from './routes/spray-foam-insulation-calgary'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as WholeHouseWaterFilterCalgaryRouteImport } from './routes/whole-house-water-filter-calgary'
 import { Route as WindowReplacementCalgaryRouteImport } from './routes/window-replacement-calgary'
-import { Route as BlogIndexRouteImport } from './routes/blog.index'
-import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as BlogSlugRouteImport } from './routes/blog_.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -55,6 +56,11 @@ const PermanentChristmasLightsCalgaryRoute =
     path: '/permanent-christmas-lights-calgary',
     getParentRoute: () => rootRouteImport,
   } as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolarPanelCostCalgaryRoute = SolarPanelCostCalgaryRouteImport.update({
   id: '/solar-panel-cost-calgary',
   path: '/solar-panel-cost-calgary',
@@ -77,6 +83,11 @@ const SprayFoamInsulationCalgaryRoute =
     path: '/spray-foam-insulation-calgary',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WholeHouseWaterFilterCalgaryRoute =
   WholeHouseWaterFilterCalgaryRouteImport.update({
     id: '/whole-house-water-filter-calgary',
@@ -89,64 +100,63 @@ const WindowReplacementCalgaryRoute =
     path: '/window-replacement-calgary',
     getParentRoute: () => rootRouteImport,
   } as any)
-const BlogIndexRoute = BlogIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => BlogRoute,
-} as any)
 const BlogSlugRoute = BlogSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => BlogRoute,
+  id: '/blog_/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
-  '/blog': typeof BlogRouteWithChildren
+  '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
+  '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
+  '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
   '/window-replacement-calgary': typeof WindowReplacementCalgaryRoute
   '/blog/$slug': typeof BlogSlugRoute
-  '/blog/': typeof BlogIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
+  '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
+  '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
+  '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
   '/window-replacement-calgary': typeof WindowReplacementCalgaryRoute
   '/blog/$slug': typeof BlogSlugRoute
-  '/blog': typeof BlogIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
-  '/blog': typeof BlogRouteWithChildren
+  '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
+  '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
+  '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
   '/window-replacement-calgary': typeof WindowReplacementCalgaryRoute
-  '/blog/$slug': typeof BlogSlugRoute
-  '/blog/': typeof BlogIndexRoute
+  '/blog_/$slug': typeof BlogSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -157,29 +167,32 @@ export interface FileRouteTypes {
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
     | '/permanent-christmas-lights-calgary'
+    | '/privacy'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
     | '/solar-panels-calgary'
     | '/spray-foam-insulation-calgary'
+    | '/terms'
     | '/whole-house-water-filter-calgary'
     | '/window-replacement-calgary'
     | '/blog/$slug'
-    | '/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/air-conditioning-calgary'
+    | '/blog'
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
     | '/permanent-christmas-lights-calgary'
+    | '/privacy'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
     | '/solar-panels-calgary'
     | '/spray-foam-insulation-calgary'
+    | '/terms'
     | '/whole-house-water-filter-calgary'
     | '/window-replacement-calgary'
     | '/blog/$slug'
-    | '/blog'
   id:
     | '__root__'
     | '/'
@@ -188,29 +201,33 @@ export interface FileRouteTypes {
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
     | '/permanent-christmas-lights-calgary'
+    | '/privacy'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
     | '/solar-panels-calgary'
     | '/spray-foam-insulation-calgary'
+    | '/terms'
     | '/whole-house-water-filter-calgary'
     | '/window-replacement-calgary'
-    | '/blog/$slug'
-    | '/blog/'
+    | '/blog_/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AirConditioningCalgaryRoute: typeof AirConditioningCalgaryRoute
-  BlogRoute: typeof BlogRouteWithChildren
+  BlogRoute: typeof BlogRoute
   CalgarySolarCompaniesRoute: typeof CalgarySolarCompaniesRoute
   HeatPumpCalgaryRoute: typeof HeatPumpCalgaryRoute
   PermanentChristmasLightsCalgaryRoute: typeof PermanentChristmasLightsCalgaryRoute
+  PrivacyRoute: typeof PrivacyRoute
   SolarPanelCostCalgaryRoute: typeof SolarPanelCostCalgaryRoute
   SolarPanelInstallationCalgaryRoute: typeof SolarPanelInstallationCalgaryRoute
   SolarPanelsCalgaryRoute: typeof SolarPanelsCalgaryRoute
   SprayFoamInsulationCalgaryRoute: typeof SprayFoamInsulationCalgaryRoute
+  TermsRoute: typeof TermsRoute
   WholeHouseWaterFilterCalgaryRoute: typeof WholeHouseWaterFilterCalgaryRoute
   WindowReplacementCalgaryRoute: typeof WindowReplacementCalgaryRoute
+  BlogSlugRoute: typeof BlogSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -257,6 +274,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PermanentChristmasLightsCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solar-panel-cost-calgary': {
       id: '/solar-panel-cost-calgary'
       path: '/solar-panel-cost-calgary'
@@ -285,6 +309,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SprayFoamInsulationCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/whole-house-water-filter-calgary': {
       id: '/whole-house-water-filter-calgary'
       path: '/whole-house-water-filter-calgary'
@@ -299,48 +330,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WindowReplacementCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/blog/': {
-      id: '/blog/'
-      path: '/'
-      fullPath: '/blog/'
-      preLoaderRoute: typeof BlogIndexRouteImport
-      parentRoute: typeof BlogRoute
-    }
-    '/blog/$slug': {
-      id: '/blog/$slug'
-      path: '/$slug'
+    '/blog_/$slug': {
+      id: '/blog_/$slug'
+      path: '/blog/$slug'
       fullPath: '/blog/$slug'
       preLoaderRoute: typeof BlogSlugRouteImport
-      parentRoute: typeof BlogRoute
+      parentRoute: typeof rootRouteImport
     }
   }
 }
 
-interface BlogRouteChildren {
-  BlogSlugRoute: typeof BlogSlugRoute
-  BlogIndexRoute: typeof BlogIndexRoute
-}
-
-const BlogRouteChildren: BlogRouteChildren = {
-  BlogSlugRoute: BlogSlugRoute,
-  BlogIndexRoute: BlogIndexRoute,
-}
-
-const BlogRouteWithChildren = BlogRoute._addFileChildren(BlogRouteChildren)
-
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AirConditioningCalgaryRoute: AirConditioningCalgaryRoute,
-  BlogRoute: BlogRouteWithChildren,
+  BlogRoute: BlogRoute,
   CalgarySolarCompaniesRoute: CalgarySolarCompaniesRoute,
   HeatPumpCalgaryRoute: HeatPumpCalgaryRoute,
   PermanentChristmasLightsCalgaryRoute: PermanentChristmasLightsCalgaryRoute,
+  PrivacyRoute: PrivacyRoute,
   SolarPanelCostCalgaryRoute: SolarPanelCostCalgaryRoute,
   SolarPanelInstallationCalgaryRoute: SolarPanelInstallationCalgaryRoute,
   SolarPanelsCalgaryRoute: SolarPanelsCalgaryRoute,
   SprayFoamInsulationCalgaryRoute: SprayFoamInsulationCalgaryRoute,
+  TermsRoute: TermsRoute,
   WholeHouseWaterFilterCalgaryRoute: WholeHouseWaterFilterCalgaryRoute,
   WindowReplacementCalgaryRoute: WindowReplacementCalgaryRoute,
+  BlogSlugRoute: BlogSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
