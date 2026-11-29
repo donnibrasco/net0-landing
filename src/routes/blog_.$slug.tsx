@@ -5,19 +5,22 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { getArticle } from "@/lib/articles";
 import { articleJsonLd, pageHead } from "@/lib/seo";
 
-export const Route = createFileRoute("/blog/$slug")({
+export const Route = createFileRoute("/blog_/$slug")({
   loader: ({ params }) => {
     const article = getArticle(params.slug);
     if (!article) throw notFound();
     return article;
   },
-  head: ({ loaderData }) => {
+  head: ({ loaderData, params }) => {
     if (!loaderData) {
+      const head = pageHead({
+        title: "Article not found — net0 Energy",
+        description: "That article is not on the net0 site.",
+        path: `/blog/${params.slug}`,
+      });
       return {
-        meta: [
-          { title: "Article not found — net0 Energy" },
-          { name: "robots", content: "noindex" },
-        ],
+        ...head,
+        meta: [...head.meta, { name: "robots", content: "noindex" }],
       };
     }
     return pageHead({

@@ -19,10 +19,9 @@ export interface Article {
 export const articles: Article[] = [
   {
     slug: "alberta-ai-data-centers-energy-costs",
-    title:
-      "Why AI Data Centers Are Pushing Alberta's Power Bills Higher — and What Homeowners Can Do",
+    title: "Why AI Data Centers Raise Alberta Power Bills",
     description:
-      "Alberta's electricity demand is surging as AI data centers flock to the province. Here's what that means for your monthly power bill — and how rooftop solar locks in your rate.",
+      "Alberta power demand is surging as AI data centers move in. Here is what that means for your monthly bill, and how rooftop solar locks in your rate.",
     category: "Energy market",
     date: "September 2026",
     publishedOn: "2026-09-01",

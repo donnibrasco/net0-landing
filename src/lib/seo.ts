@@ -1,9 +1,32 @@
 import type { JSX } from "react";
 
 import { articles } from "./articles";
-import { addonNav, guideNav, site, absoluteUrl, addressLine } from "./site";
+import { addonNav, guideNav, site, absoluteUrl, addressLine, mapsHref } from "./site";
 
 type JsonLd = Record<string, unknown>;
+
+const businessId = `${site.url}/#business`;
+
+const serviceCities = ["Calgary", "Airdrie", "Chestermere", "Cochrane", "Okotoks"] as const;
+
+/** Content revision date for URLs that do not have their own publish date. */
+const siteUpdatedOn = "2026-11-28";
+
+function areaServed(): JsonLd[] {
+  return serviceCities.map((name) => ({
+    "@type": "City",
+    name,
+    containedInPlace: {
+      "@type": "State",
+      name: "Alberta",
+    },
+  }));
+}
+
+function lastmodFor(path: string): string {
+  const article = articles.find((item) => path === `/blog/${item.slug}`);
+  return article?.publishedOn ?? siteUpdatedOn;
+}
 
 type Head = {
   meta: Array<JSX.IntrinsicElements["meta"]>;
@@ -21,14 +44,18 @@ type PageHeadInput = {
 export function localBusinessJsonLd(): JsonLd {
   return {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "SolarEnergyCompany"],
+    "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+    "@id": businessId,
     name: site.name,
     alternateName: site.legalName,
     url: absoluteUrl("/"),
+    logo: absoluteUrl("/favicon.svg"),
     telephone: site.phoneSchema,
     email: site.email,
     image: absoluteUrl(site.ogImagePath),
     description: "net0 designs and installs residential solar for homes in Calgary, Alberta.",
+    priceRange: "$$$",
+    hasMap: mapsHref(),
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.street,
@@ -37,16 +64,7 @@ export function localBusinessJsonLd(): JsonLd {
       postalCode: site.address.postalCode,
       addressCountry: site.address.countryCode,
     },
-    areaServed: {
-      "@type": "City",
-      name: "Calgary",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Calgary",
-        addressRegion: "AB",
-        addressCountry: "CA",
-      },
-    },
+    areaServed: areaServed(),
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -64,31 +82,6 @@ export function serviceJsonLd(service: {
   description: string;
   path: string;
 }): JsonLd {
-  const provider = {
-    "@type": "LocalBusiness",
-    name: site.name,
-    url: absoluteUrl("/"),
-    telephone: site.phoneSchema,
-    email: site.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: site.address.street,
-      addressLocality: site.address.city,
-      addressRegion: site.address.region,
-      postalCode: site.address.postalCode,
-      addressCountry: site.address.countryCode,
-    },
-    areaServed: {
-      "@type": "City",
-      name: "Calgary",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Calgary",
-        addressRegion: "AB",
-        addressCountry: "CA",
-      },
-    },
-  };
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -96,8 +89,8 @@ export function serviceJsonLd(service: {
     serviceType: service.serviceType,
     description: service.description,
     url: absoluteUrl(service.path),
-    areaServed: provider.areaServed,
-    provider,
+    areaServed: areaServed(),
+    provider: { "@id": businessId },
   };
 }
 
@@ -185,12 +178,18 @@ export function indexablePaths(): string[] {
     ...addonNav.map((item) => item.to),
     "/blog",
     ...articles.map((article) => `/blog/${article.slug}`),
+    "/privacy",
+    "/terms",
   ];
 }
 
 export function sitemapXml(): string {
   const urls = indexablePaths()
-    .map((path) => `  <url>\n    <loc>${absoluteUrl(path)}</loc>\n  </url>`)
+    .map((path) => {
+      const loc = absoluteUrl(path);
+      const lastmod = lastmodFor(path);
+      return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod}</lastmod>\n  </url>`;
+    })
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }

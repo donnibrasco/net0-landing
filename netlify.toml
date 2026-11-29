@@ -1,0 +1,5 @@
+# Nitro's Netlify preset writes static files to dist and the server to
+# .netlify/functions-internal. The site UI still publishes dist/client.
+[build]
+  command = "bun run build"
+  publish = "dist"

@@ -43,7 +43,9 @@ export type AppPath =
   | "/heat-pump-calgary"
   | "/air-conditioning-calgary"
   | "/whole-house-water-filter-calgary"
-  | "/spray-foam-insulation-calgary";
+  | "/spray-foam-insulation-calgary"
+  | "/privacy"
+  | "/terms";
 
 const appPaths = new Set<string>([
   "/",
@@ -58,6 +60,8 @@ const appPaths = new Set<string>([
   "/air-conditioning-calgary",
   "/whole-house-water-filter-calgary",
   "/spray-foam-insulation-calgary",
+  "/privacy",
+  "/terms",
 ]);
 
 export function isAppPath(href: string): href is AppPath {
@@ -70,9 +74,10 @@ export function addressLine(): string {
 }
 
 export function absoluteUrl(path: string): string {
-  if (path === "/" || path === "") return `${site.url}/`;
-  const normalized = path.startsWith("/") ? path : `/${path}`;
-  return `${site.url}${normalized}`;
+  if (path === "/" || path === "") return site.url;
+  const withLeading = path.startsWith("/") ? path : `/${path}`;
+  const withoutTrailing = withLeading.replace(/\/+$/, "");
+  return `${site.url}${withoutTrailing}`;
 }
 
 export function phoneHref(): string {

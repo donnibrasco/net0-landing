@@ -45,6 +45,17 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+function redirectTrailingSlash(request: Request): Response | undefined {
+  if (request.method !== "GET" && request.method !== "HEAD") return undefined;
+  const url = new URL(request.url);
+  if (url.pathname.length <= 1 || !url.pathname.endsWith("/")) return undefined;
+  url.pathname = url.pathname.replace(/\/+$/, "");
+  return new Response(null, {
+    status: 301,
+    headers: { location: `${url.pathname}${url.search}` },
+  });
+}
+
 function seoFileResponse(request: Request): Response | undefined {
   const { pathname } = new URL(request.url);
   if (pathname === "/sitemap.xml") {
@@ -69,6 +80,8 @@ function seoFileResponse(request: Request): Response | undefined {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const slashRedirect = redirectTrailingSlash(request);
+      if (slashRedirect) return slashRedirect;
       const seoResponse = seoFileResponse(request);
       if (seoResponse) return seoResponse;
       const handler = await getServerEntry();
