@@ -12,6 +12,11 @@ const serviceCities = ["Calgary", "Airdrie", "Chestermere", "Cochrane", "Okotoks
 /** Content revision date for URLs that do not have their own publish date. */
 const siteUpdatedOn = "2026-11-28";
 
+/** Root articles that are not under /blog. */
+const pageUpdatedOn: Record<string, string> = {
+  "/heat-pump-grants-alberta": "2026-12-12",
+};
+
 function areaServed(): JsonLd[] {
   return serviceCities.map((name) => ({
     "@type": "City",
@@ -24,6 +29,8 @@ function areaServed(): JsonLd[] {
 }
 
 function lastmodFor(path: string): string {
+  const dated = pageUpdatedOn[path];
+  if (dated) return dated;
   const article = articles.find((item) => path === `/blog/${item.slug}`);
   return article?.publishedOn ?? siteUpdatedOn;
 }
@@ -38,6 +45,10 @@ type PageHeadInput = {
   description: string;
   path: string;
   ogType?: "website" | "article";
+  /** Open Graph title when it should differ from the document title. Twitter uses this too. */
+  ogTitle?: string;
+  /** Open Graph description when it should differ from the meta description. Twitter uses this too. */
+  ogDescription?: string;
   jsonLd?: JsonLd[];
 };
 
@@ -141,18 +152,22 @@ export function pageHead({
   description,
   path,
   ogType = "website",
+  ogTitle,
+  ogDescription,
   jsonLd = [],
 }: PageHeadInput): Head {
   const url = absoluteUrl(path);
   const image = absoluteUrl(site.ogImagePath);
+  const socialTitle = ogTitle ?? title;
+  const socialDescription = ogDescription ?? description;
   // TanStack Start renders `title` and `script:ld+json` meta entries at runtime.
   // The React meta element type does not list those keys, so the object is asserted.
   return {
     meta: [
       { title },
       { name: "description", content: description },
-      { property: "og:title", content: title },
-      { property: "og:description", content: description },
+      { property: "og:title", content: socialTitle },
+      { property: "og:description", content: socialDescription },
       { property: "og:type", content: ogType },
       { property: "og:url", content: url },
       { property: "og:image", content: image },
@@ -162,8 +177,8 @@ export function pageHead({
       { property: "og:locale", content: site.locale },
       { property: "og:site_name", content: site.name },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: title },
-      { name: "twitter:description", content: description },
+      { name: "twitter:title", content: socialTitle },
+      { name: "twitter:description", content: socialDescription },
       { name: "twitter:image", content: image },
       ...jsonLd.map((data) => ({ "script:ld+json": data })),
     ],
@@ -176,6 +191,7 @@ export function indexablePaths(): string[] {
     "/",
     ...guideNav.map((item) => item.to),
     ...addonNav.map((item) => item.to),
+    "/heat-pump-grants-alberta",
     "/blog",
     ...articles.map((article) => `/blog/${article.slug}`),
     "/privacy",
