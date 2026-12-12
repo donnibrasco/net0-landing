@@ -190,6 +190,10 @@ export const heatPumpGrantsSections: readonly GrantsSection[] = [
         kind: "p",
         text: "So in Calgary, a heat pump pays off in other ways: it replaces your [air conditioner](/air-conditioning-calgary), runs alongside the furnace as a hybrid on mild days, or replaces electric heat.",
       },
+      {
+        kind: "p",
+        text: "The energy-charge comparison is written out in [heat pump vs gas furnace in Calgary](/heat-pump-vs-gas-furnace-calgary).",
+      },
     ],
   },
   {

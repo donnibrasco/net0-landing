@@ -512,6 +512,23 @@ function Index() {
             <p className="mt-4 text-sm font-semibold text-primary">
               Serving Calgary and surrounding communities.
             </p>
+            <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+              Including{" "}
+              <Link
+                to="/solar-panels-airdrie"
+                className="font-medium text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
+              >
+                Airdrie
+              </Link>{" "}
+              and{" "}
+              <Link
+                to="/solar-panels-okotoks"
+                className="font-medium text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
+              >
+                Okotoks
+              </Link>
+              .
+            </p>
           </div>
 
           <div className="relative mx-auto h-[430px] w-full max-w-[610px] self-end sm:h-[570px] lg:h-[650px] lg:max-w-[690px] lg:self-center">

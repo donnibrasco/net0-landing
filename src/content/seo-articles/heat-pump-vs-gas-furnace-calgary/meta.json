@@ -1,0 +1,145 @@
+{
+  "slug": "heat-pump-vs-gas-furnace-calgary",
+  "canonical_url": "https://gonet0.ca/heat-pump-vs-gas-furnace-calgary",
+  "alt_path_note": "Existing blog posts live at /blog/<slug> (e.g. /blog/alberta-ai-data-centers-energy-costs); service pages live at the root. If published under /blog/, update canonical_url, og url and jsonld url/@id to match.",
+  "h1": "Heat Pump vs Gas Furnace in Calgary: Running Costs Compared",
+  "title": "Heat Pump vs Gas Furnace in Calgary: Running Costs | net0",
+  "title_chars": 57,
+  "description": "A gas furnace costs about $1.92 per GJ of heat in Calgary vs $10-$15 for a heat pump. Rates, hybrid options and 2027 rebates, checked Dec 2026.",
+  "description_chars": 143,
+  "og": {
+    "title": "Heat Pump vs Gas Furnace in Calgary: Running Costs Compared",
+    "description": "On Alberta's December 2026 rates, gas heat is several times cheaper. When a heat pump still makes sense in Calgary.",
+    "url": "https://gonet0.ca/heat-pump-vs-gas-furnace-calgary",
+    "type": "article",
+    "image": "https://gonet0.ca/og.jpg",
+    "site_name": "net0"
+  },
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "internal_links": [
+    {
+      "anchor": "central AC",
+      "href": "/air-conditioning-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "heat pump grants guide",
+      "href": "/heat-pump-grants-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "solar panels in a Calgary winter",
+      "href": "/solar-panels-winter-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Solar Club and seasonal plans",
+      "href": "/solar-club-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "cold-climate heat pumps",
+      "href": "/heat-pump-calgary",
+      "placed_in_article": true
+    }
+  ],
+  "inbound_links_to_add": [
+    {
+      "from": "/heat-pump-calgary",
+      "anchor": "heat pump vs gas furnace running costs in Calgary",
+      "href": "/heat-pump-vs-gas-furnace-calgary"
+    },
+    {
+      "from": "/heat-pump-grants-alberta",
+      "anchor": "heat pump vs gas furnace in Calgary",
+      "href": "/heat-pump-vs-gas-furnace-calgary"
+    }
+  ],
+  "sitemap_add": "https://gonet0.ca/heat-pump-vs-gas-furnace-calgary",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Heat Pump vs Gas Furnace in Calgary: Running Costs Compared",
+      "description": "A gas furnace costs about $1.92 per GJ of heat in Calgary vs $10-$15 for a heat pump. Rates, hybrid options and 2027 rebates, checked Dec 2026.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gonet0.ca/heat-pump-vs-gas-furnace-calgary"
+      },
+      "url": "https://gonet0.ca/heat-pump-vs-gas-furnace-calgary",
+      "image": "https://gonet0.ca/og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gonet0.ca/og.jpg"
+        }
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a heat pump cheaper to run than a gas furnace in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, a gas furnace is cheaper to run in Calgary at current rates. Heat from a 95% furnace costs about $1.92 per GJ on December 2026 gas, versus roughly $10 to $15 per GJ from a heat pump at 2027 electricity rates. That's energy charges only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the end of the carbon tax change the comparison?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it widened the gap in favour of gas. The federal fuel charge on natural gas ended April 1, 2025. Alberta gas is now billed without it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does a heat pump make sense in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A heat pump makes sense when it also replaces an air conditioner, runs as a hybrid with a gas furnace, or replaces electric heat. As a straight furnace replacement for lower bills, it usually doesn't pay in Calgary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a hybrid heat pump system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A hybrid system pairs a heat pump with a gas furnace and switches between them. The heat pump heats on milder days and the furnace takes over in the coldest weather. It also provides summer cooling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will solar panels pay for my heat pump's electricity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solar can offset a large share over a year, but not in midwinter. Calgary panels produce about half as much in December as in July, when heating demand is highest. Tell your solar installer about the heat pump before sizing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a rebate for heat pumps in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not a cash rebate today. The federal National Heat Pump Rebate is expected to open in early 2027, and Calgary's CEIP loan reopens to new applications on January 26, 2027. Alberta has no provincial heat pump rebate."
+          }
+        }
+      ]
+    }
+  ]
+}

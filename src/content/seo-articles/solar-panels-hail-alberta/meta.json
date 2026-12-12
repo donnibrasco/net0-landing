@@ -1,0 +1,130 @@
+{
+  "slug": "solar-panels-hail-alberta",
+  "canonical_url": "https://gonet0.ca/solar-panels-hail-alberta",
+  "alt_path_note": "Existing blog posts live at /blog/<slug> (e.g. /blog/alberta-ai-data-centers-energy-costs); service pages live at the root. If published under /blog/, update canonical_url, og url and jsonld url/@id to match.",
+  "h1": "Solar Panels and Hail in Alberta: Ratings, Insurance and Real Risk",
+  "title": "Solar Panels and Hail in Alberta: Ratings & Insurance | net0",
+  "title_chars": 60,
+  "description": "Calgary's 2024 hailstorm cost $3.25B insured. What solar hail ratings really test, how home insurance covers panels, and what to do after a storm.",
+  "description_chars": 146,
+  "og": {
+    "title": "Solar Panels and Hail in Alberta: Ratings, Insurance and Real Risk",
+    "description": "The baseline hail test uses 25 mm ice balls; Calgary has seen egg-sized hail. Ratings, insurance questions and post-storm steps.",
+    "url": "https://gonet0.ca/solar-panels-hail-alberta",
+    "type": "article",
+    "image": "https://gonet0.ca/og.jpg",
+    "site_name": "net0"
+  },
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "internal_links": [
+    {
+      "anchor": "CEIP solar financing in Calgary",
+      "href": "/ceip-solar-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "solar panels in Calgary",
+      "href": "/solar-panels-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "solar panels in a Calgary winter",
+      "href": "/solar-panels-winter-calgary",
+      "placed_in_article": true
+    }
+  ],
+  "inbound_links_to_add": [
+    {
+      "from": "/solar-panels-calgary",
+      "anchor": "solar panels and hail: ratings and insurance",
+      "href": "/solar-panels-hail-alberta"
+    }
+  ],
+  "sitemap_add": "https://gonet0.ca/solar-panels-hail-alberta",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Solar Panels and Hail in Alberta: Ratings, Insurance and Real Risk",
+      "description": "Calgary's 2024 hailstorm cost $3.25B insured. What solar hail ratings really test, how home insurance covers panels, and what to do after a storm.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gonet0.ca/solar-panels-hail-alberta"
+      },
+      "url": "https://gonet0.ca/solar-panels-hail-alberta",
+      "image": "https://gonet0.ca/og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gonet0.ca/og.jpg"
+        }
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can solar panels survive hail in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, panels survive most hail, but not every storm. The baseline IEC 61215 test uses ice balls of at least 25 mm, while Calgary's 2024 storm produced reports of chicken-egg-sized hail. Modules tested to IEC TS 63397, for increased hail resistance, give more margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does home insurance cover hail damage to solar panels in Alberta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually yes, but confirm it in writing with your insurer. The Insurance Bureau of Canada says hail damage is covered by standard home policies, and some insurers cover panels in the base policy while others need an endorsement. Raise your dwelling limit to include the system's replacement cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What hail rating should I look for on solar panels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look for the ice-ball size the module passed, not just \"IEC 61215 certified.\" IEC 61215 tests with at least 25 mm ice balls. Modules tested under IEC TS 63397:2022 have been checked for increased hail resistance with larger ice balls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if hail damaged my solar panels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check your monitoring for a drop in output compared with similar sunny weather before the storm. Hail can crack cells without breaking the glass, so panels can look fine and still lose output. Ask your installer to inspect if output drops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I tell my insurer before installing solar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, tell your insurer before installation. CBC News reported Canadians whose insurance was cancelled after adding solar panels. Ask whether panels are covered under dwelling coverage or need an endorsement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I replace my roof before adding solar in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if the roof is near the end of its life. The Utilities Consumer Advocate recommends replacing or reinforcing it first, which can add $5,000 to $15,000. Removing panels later for a hail roof claim also costs money."
+          }
+        }
+      ]
+    }
+  ]
+}

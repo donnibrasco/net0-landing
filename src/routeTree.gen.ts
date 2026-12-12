@@ -11,15 +11,25 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AirConditioningCalgaryRouteImport } from './routes/air-conditioning-calgary'
+import { Route as AlbertaSolarRebatesRouteImport } from './routes/alberta-solar-rebates'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CalgarySolarCompaniesRouteImport } from './routes/calgary-solar-companies'
+import { Route as CeipSolarCalgaryRouteImport } from './routes/ceip-solar-calgary'
 import { Route as HeatPumpCalgaryRouteImport } from './routes/heat-pump-calgary'
 import { Route as HeatPumpGrantsAlbertaRouteImport } from './routes/heat-pump-grants-alberta'
+import { Route as HeatPumpVsGasFurnaceCalgaryRouteImport } from './routes/heat-pump-vs-gas-furnace-calgary'
+import { Route as NetMeteringAlbertaRouteImport } from './routes/net-metering-alberta'
 import { Route as PermanentChristmasLightsCalgaryRouteImport } from './routes/permanent-christmas-lights-calgary'
 import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as SolarBatteryStorageAlbertaRouteImport } from './routes/solar-battery-storage-alberta'
+import { Route as SolarClubAlbertaRouteImport } from './routes/solar-club-alberta'
 import { Route as SolarPanelCostCalgaryRouteImport } from './routes/solar-panel-cost-calgary'
 import { Route as SolarPanelInstallationCalgaryRouteImport } from './routes/solar-panel-installation-calgary'
+import { Route as SolarPanelsAirdrieRouteImport } from './routes/solar-panels-airdrie'
 import { Route as SolarPanelsCalgaryRouteImport } from './routes/solar-panels-calgary'
+import { Route as SolarPanelsHailAlbertaRouteImport } from './routes/solar-panels-hail-alberta'
+import { Route as SolarPanelsOkotoksRouteImport } from './routes/solar-panels-okotoks'
+import { Route as SolarPanelsWinterCalgaryRouteImport } from './routes/solar-panels-winter-calgary'
 import { Route as SprayFoamInsulationCalgaryRouteImport } from './routes/spray-foam-insulation-calgary'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as WholeHouseWaterFilterCalgaryRouteImport } from './routes/whole-house-water-filter-calgary'
@@ -36,6 +46,11 @@ const AirConditioningCalgaryRoute = AirConditioningCalgaryRouteImport.update({
   path: '/air-conditioning-calgary',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlbertaSolarRebatesRoute = AlbertaSolarRebatesRouteImport.update({
+  id: '/alberta-solar-rebates',
+  path: '/alberta-solar-rebates',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogRoute = BlogRouteImport.update({
   id: '/blog',
   path: '/blog',
@@ -46,6 +61,11 @@ const CalgarySolarCompaniesRoute = CalgarySolarCompaniesRouteImport.update({
   path: '/calgary-solar-companies',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CeipSolarCalgaryRoute = CeipSolarCalgaryRouteImport.update({
+  id: '/ceip-solar-calgary',
+  path: '/ceip-solar-calgary',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const HeatPumpCalgaryRoute = HeatPumpCalgaryRouteImport.update({
   id: '/heat-pump-calgary',
   path: '/heat-pump-calgary',
@@ -54,6 +74,17 @@ const HeatPumpCalgaryRoute = HeatPumpCalgaryRouteImport.update({
 const HeatPumpGrantsAlbertaRoute = HeatPumpGrantsAlbertaRouteImport.update({
   id: '/heat-pump-grants-alberta',
   path: '/heat-pump-grants-alberta',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HeatPumpVsGasFurnaceCalgaryRoute =
+  HeatPumpVsGasFurnaceCalgaryRouteImport.update({
+    id: '/heat-pump-vs-gas-furnace-calgary',
+    path: '/heat-pump-vs-gas-furnace-calgary',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const NetMeteringAlbertaRoute = NetMeteringAlbertaRouteImport.update({
+  id: '/net-metering-alberta',
+  path: '/net-metering-alberta',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PermanentChristmasLightsCalgaryRoute =
@@ -67,6 +98,17 @@ const PrivacyRoute = PrivacyRouteImport.update({
   path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SolarBatteryStorageAlbertaRoute =
+  SolarBatteryStorageAlbertaRouteImport.update({
+    id: '/solar-battery-storage-alberta',
+    path: '/solar-battery-storage-alberta',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SolarClubAlbertaRoute = SolarClubAlbertaRouteImport.update({
+  id: '/solar-club-alberta',
+  path: '/solar-club-alberta',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolarPanelCostCalgaryRoute = SolarPanelCostCalgaryRouteImport.update({
   id: '/solar-panel-cost-calgary',
   path: '/solar-panel-cost-calgary',
@@ -78,11 +120,32 @@ const SolarPanelInstallationCalgaryRoute =
     path: '/solar-panel-installation-calgary',
     getParentRoute: () => rootRouteImport,
   } as any)
+const SolarPanelsAirdrieRoute = SolarPanelsAirdrieRouteImport.update({
+  id: '/solar-panels-airdrie',
+  path: '/solar-panels-airdrie',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SolarPanelsCalgaryRoute = SolarPanelsCalgaryRouteImport.update({
   id: '/solar-panels-calgary',
   path: '/solar-panels-calgary',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SolarPanelsHailAlbertaRoute = SolarPanelsHailAlbertaRouteImport.update({
+  id: '/solar-panels-hail-alberta',
+  path: '/solar-panels-hail-alberta',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolarPanelsOkotoksRoute = SolarPanelsOkotoksRouteImport.update({
+  id: '/solar-panels-okotoks',
+  path: '/solar-panels-okotoks',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SolarPanelsWinterCalgaryRoute =
+  SolarPanelsWinterCalgaryRouteImport.update({
+    id: '/solar-panels-winter-calgary',
+    path: '/solar-panels-winter-calgary',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const SprayFoamInsulationCalgaryRoute =
   SprayFoamInsulationCalgaryRouteImport.update({
     id: '/spray-foam-insulation-calgary',
@@ -115,15 +178,25 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
+  '/alberta-solar-rebates': typeof AlbertaSolarRebatesRoute
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
+  '/ceip-solar-calgary': typeof CeipSolarCalgaryRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
+  '/heat-pump-vs-gas-furnace-calgary': typeof HeatPumpVsGasFurnaceCalgaryRoute
+  '/net-metering-alberta': typeof NetMeteringAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
+  '/solar-battery-storage-alberta': typeof SolarBatteryStorageAlbertaRoute
+  '/solar-club-alberta': typeof SolarClubAlbertaRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
+  '/solar-panels-airdrie': typeof SolarPanelsAirdrieRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
+  '/solar-panels-hail-alberta': typeof SolarPanelsHailAlbertaRoute
+  '/solar-panels-okotoks': typeof SolarPanelsOkotoksRoute
+  '/solar-panels-winter-calgary': typeof SolarPanelsWinterCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
   '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
@@ -133,15 +206,25 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
+  '/alberta-solar-rebates': typeof AlbertaSolarRebatesRoute
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
+  '/ceip-solar-calgary': typeof CeipSolarCalgaryRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
+  '/heat-pump-vs-gas-furnace-calgary': typeof HeatPumpVsGasFurnaceCalgaryRoute
+  '/net-metering-alberta': typeof NetMeteringAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
+  '/solar-battery-storage-alberta': typeof SolarBatteryStorageAlbertaRoute
+  '/solar-club-alberta': typeof SolarClubAlbertaRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
+  '/solar-panels-airdrie': typeof SolarPanelsAirdrieRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
+  '/solar-panels-hail-alberta': typeof SolarPanelsHailAlbertaRoute
+  '/solar-panels-okotoks': typeof SolarPanelsOkotoksRoute
+  '/solar-panels-winter-calgary': typeof SolarPanelsWinterCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
   '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
@@ -152,15 +235,25 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/air-conditioning-calgary': typeof AirConditioningCalgaryRoute
+  '/alberta-solar-rebates': typeof AlbertaSolarRebatesRoute
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
+  '/ceip-solar-calgary': typeof CeipSolarCalgaryRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
   '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
+  '/heat-pump-vs-gas-furnace-calgary': typeof HeatPumpVsGasFurnaceCalgaryRoute
+  '/net-metering-alberta': typeof NetMeteringAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
+  '/solar-battery-storage-alberta': typeof SolarBatteryStorageAlbertaRoute
+  '/solar-club-alberta': typeof SolarClubAlbertaRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
   '/solar-panel-installation-calgary': typeof SolarPanelInstallationCalgaryRoute
+  '/solar-panels-airdrie': typeof SolarPanelsAirdrieRoute
   '/solar-panels-calgary': typeof SolarPanelsCalgaryRoute
+  '/solar-panels-hail-alberta': typeof SolarPanelsHailAlbertaRoute
+  '/solar-panels-okotoks': typeof SolarPanelsOkotoksRoute
+  '/solar-panels-winter-calgary': typeof SolarPanelsWinterCalgaryRoute
   '/spray-foam-insulation-calgary': typeof SprayFoamInsulationCalgaryRoute
   '/terms': typeof TermsRoute
   '/whole-house-water-filter-calgary': typeof WholeHouseWaterFilterCalgaryRoute
@@ -172,15 +265,25 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/air-conditioning-calgary'
+    | '/alberta-solar-rebates'
     | '/blog'
     | '/calgary-solar-companies'
+    | '/ceip-solar-calgary'
     | '/heat-pump-calgary'
     | '/heat-pump-grants-alberta'
+    | '/heat-pump-vs-gas-furnace-calgary'
+    | '/net-metering-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
+    | '/solar-battery-storage-alberta'
+    | '/solar-club-alberta'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
+    | '/solar-panels-airdrie'
     | '/solar-panels-calgary'
+    | '/solar-panels-hail-alberta'
+    | '/solar-panels-okotoks'
+    | '/solar-panels-winter-calgary'
     | '/spray-foam-insulation-calgary'
     | '/terms'
     | '/whole-house-water-filter-calgary'
@@ -190,15 +293,25 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/air-conditioning-calgary'
+    | '/alberta-solar-rebates'
     | '/blog'
     | '/calgary-solar-companies'
+    | '/ceip-solar-calgary'
     | '/heat-pump-calgary'
     | '/heat-pump-grants-alberta'
+    | '/heat-pump-vs-gas-furnace-calgary'
+    | '/net-metering-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
+    | '/solar-battery-storage-alberta'
+    | '/solar-club-alberta'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
+    | '/solar-panels-airdrie'
     | '/solar-panels-calgary'
+    | '/solar-panels-hail-alberta'
+    | '/solar-panels-okotoks'
+    | '/solar-panels-winter-calgary'
     | '/spray-foam-insulation-calgary'
     | '/terms'
     | '/whole-house-water-filter-calgary'
@@ -208,15 +321,25 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/air-conditioning-calgary'
+    | '/alberta-solar-rebates'
     | '/blog'
     | '/calgary-solar-companies'
+    | '/ceip-solar-calgary'
     | '/heat-pump-calgary'
     | '/heat-pump-grants-alberta'
+    | '/heat-pump-vs-gas-furnace-calgary'
+    | '/net-metering-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
+    | '/solar-battery-storage-alberta'
+    | '/solar-club-alberta'
     | '/solar-panel-cost-calgary'
     | '/solar-panel-installation-calgary'
+    | '/solar-panels-airdrie'
     | '/solar-panels-calgary'
+    | '/solar-panels-hail-alberta'
+    | '/solar-panels-okotoks'
+    | '/solar-panels-winter-calgary'
     | '/spray-foam-insulation-calgary'
     | '/terms'
     | '/whole-house-water-filter-calgary'
@@ -227,15 +350,25 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AirConditioningCalgaryRoute: typeof AirConditioningCalgaryRoute
+  AlbertaSolarRebatesRoute: typeof AlbertaSolarRebatesRoute
   BlogRoute: typeof BlogRoute
   CalgarySolarCompaniesRoute: typeof CalgarySolarCompaniesRoute
+  CeipSolarCalgaryRoute: typeof CeipSolarCalgaryRoute
   HeatPumpCalgaryRoute: typeof HeatPumpCalgaryRoute
   HeatPumpGrantsAlbertaRoute: typeof HeatPumpGrantsAlbertaRoute
+  HeatPumpVsGasFurnaceCalgaryRoute: typeof HeatPumpVsGasFurnaceCalgaryRoute
+  NetMeteringAlbertaRoute: typeof NetMeteringAlbertaRoute
   PermanentChristmasLightsCalgaryRoute: typeof PermanentChristmasLightsCalgaryRoute
   PrivacyRoute: typeof PrivacyRoute
+  SolarBatteryStorageAlbertaRoute: typeof SolarBatteryStorageAlbertaRoute
+  SolarClubAlbertaRoute: typeof SolarClubAlbertaRoute
   SolarPanelCostCalgaryRoute: typeof SolarPanelCostCalgaryRoute
   SolarPanelInstallationCalgaryRoute: typeof SolarPanelInstallationCalgaryRoute
+  SolarPanelsAirdrieRoute: typeof SolarPanelsAirdrieRoute
   SolarPanelsCalgaryRoute: typeof SolarPanelsCalgaryRoute
+  SolarPanelsHailAlbertaRoute: typeof SolarPanelsHailAlbertaRoute
+  SolarPanelsOkotoksRoute: typeof SolarPanelsOkotoksRoute
+  SolarPanelsWinterCalgaryRoute: typeof SolarPanelsWinterCalgaryRoute
   SprayFoamInsulationCalgaryRoute: typeof SprayFoamInsulationCalgaryRoute
   TermsRoute: typeof TermsRoute
   WholeHouseWaterFilterCalgaryRoute: typeof WholeHouseWaterFilterCalgaryRoute
@@ -259,6 +392,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AirConditioningCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alberta-solar-rebates': {
+      id: '/alberta-solar-rebates'
+      path: '/alberta-solar-rebates'
+      fullPath: '/alberta-solar-rebates'
+      preLoaderRoute: typeof AlbertaSolarRebatesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog': {
       id: '/blog'
       path: '/blog'
@@ -271,6 +411,13 @@ declare module '@tanstack/react-router' {
       path: '/calgary-solar-companies'
       fullPath: '/calgary-solar-companies'
       preLoaderRoute: typeof CalgarySolarCompaniesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ceip-solar-calgary': {
+      id: '/ceip-solar-calgary'
+      path: '/ceip-solar-calgary'
+      fullPath: '/ceip-solar-calgary'
+      preLoaderRoute: typeof CeipSolarCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/heat-pump-calgary': {
@@ -287,6 +434,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HeatPumpGrantsAlbertaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/heat-pump-vs-gas-furnace-calgary': {
+      id: '/heat-pump-vs-gas-furnace-calgary'
+      path: '/heat-pump-vs-gas-furnace-calgary'
+      fullPath: '/heat-pump-vs-gas-furnace-calgary'
+      preLoaderRoute: typeof HeatPumpVsGasFurnaceCalgaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/net-metering-alberta': {
+      id: '/net-metering-alberta'
+      path: '/net-metering-alberta'
+      fullPath: '/net-metering-alberta'
+      preLoaderRoute: typeof NetMeteringAlbertaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/permanent-christmas-lights-calgary': {
       id: '/permanent-christmas-lights-calgary'
       path: '/permanent-christmas-lights-calgary'
@@ -299,6 +460,20 @@ declare module '@tanstack/react-router' {
       path: '/privacy'
       fullPath: '/privacy'
       preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solar-battery-storage-alberta': {
+      id: '/solar-battery-storage-alberta'
+      path: '/solar-battery-storage-alberta'
+      fullPath: '/solar-battery-storage-alberta'
+      preLoaderRoute: typeof SolarBatteryStorageAlbertaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solar-club-alberta': {
+      id: '/solar-club-alberta'
+      path: '/solar-club-alberta'
+      fullPath: '/solar-club-alberta'
+      preLoaderRoute: typeof SolarClubAlbertaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/solar-panel-cost-calgary': {
@@ -315,11 +490,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SolarPanelInstallationCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/solar-panels-airdrie': {
+      id: '/solar-panels-airdrie'
+      path: '/solar-panels-airdrie'
+      fullPath: '/solar-panels-airdrie'
+      preLoaderRoute: typeof SolarPanelsAirdrieRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/solar-panels-calgary': {
       id: '/solar-panels-calgary'
       path: '/solar-panels-calgary'
       fullPath: '/solar-panels-calgary'
       preLoaderRoute: typeof SolarPanelsCalgaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solar-panels-hail-alberta': {
+      id: '/solar-panels-hail-alberta'
+      path: '/solar-panels-hail-alberta'
+      fullPath: '/solar-panels-hail-alberta'
+      preLoaderRoute: typeof SolarPanelsHailAlbertaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solar-panels-okotoks': {
+      id: '/solar-panels-okotoks'
+      path: '/solar-panels-okotoks'
+      fullPath: '/solar-panels-okotoks'
+      preLoaderRoute: typeof SolarPanelsOkotoksRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/solar-panels-winter-calgary': {
+      id: '/solar-panels-winter-calgary'
+      path: '/solar-panels-winter-calgary'
+      fullPath: '/solar-panels-winter-calgary'
+      preLoaderRoute: typeof SolarPanelsWinterCalgaryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/spray-foam-insulation-calgary': {
@@ -363,15 +566,25 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AirConditioningCalgaryRoute: AirConditioningCalgaryRoute,
+  AlbertaSolarRebatesRoute: AlbertaSolarRebatesRoute,
   BlogRoute: BlogRoute,
   CalgarySolarCompaniesRoute: CalgarySolarCompaniesRoute,
+  CeipSolarCalgaryRoute: CeipSolarCalgaryRoute,
   HeatPumpCalgaryRoute: HeatPumpCalgaryRoute,
   HeatPumpGrantsAlbertaRoute: HeatPumpGrantsAlbertaRoute,
+  HeatPumpVsGasFurnaceCalgaryRoute: HeatPumpVsGasFurnaceCalgaryRoute,
+  NetMeteringAlbertaRoute: NetMeteringAlbertaRoute,
   PermanentChristmasLightsCalgaryRoute: PermanentChristmasLightsCalgaryRoute,
   PrivacyRoute: PrivacyRoute,
+  SolarBatteryStorageAlbertaRoute: SolarBatteryStorageAlbertaRoute,
+  SolarClubAlbertaRoute: SolarClubAlbertaRoute,
   SolarPanelCostCalgaryRoute: SolarPanelCostCalgaryRoute,
   SolarPanelInstallationCalgaryRoute: SolarPanelInstallationCalgaryRoute,
+  SolarPanelsAirdrieRoute: SolarPanelsAirdrieRoute,
   SolarPanelsCalgaryRoute: SolarPanelsCalgaryRoute,
+  SolarPanelsHailAlbertaRoute: SolarPanelsHailAlbertaRoute,
+  SolarPanelsOkotoksRoute: SolarPanelsOkotoksRoute,
+  SolarPanelsWinterCalgaryRoute: SolarPanelsWinterCalgaryRoute,
   SprayFoamInsulationCalgaryRoute: SprayFoamInsulationCalgaryRoute,
   TermsRoute: TermsRoute,
   WholeHouseWaterFilterCalgaryRoute: WholeHouseWaterFilterCalgaryRoute,

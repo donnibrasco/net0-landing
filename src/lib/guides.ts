@@ -106,6 +106,7 @@ export const guides = {
         paragraphs: [
           "Alberta's Micro-generation Regulation lets a homeowner generate electricity for their own use and send surplus to the grid. For a typical house the system sits in the small micro-generation category. Your electricity retailer credits exported energy under its current terms. That credit is real, and it is not a cheque for the entire bill. Fixed delivery charges, administration fees, and the difference between the retail rate and the export credit still shape the result. The credit rate and the paperwork live with the retailer and the regulation, both of which change. A proposal should show the export assumption it used, and it should say what happens to the math if that credit is lower.",
           "There is not, as of this writing, a large permanent provincial rebate that knocks a fixed amount off every Calgary install. Federal home-energy programs have opened and closed. Some Alberta municipalities have offered property-tax financing for energy upgrades, and those programs pause. net0 will only apply a program that is actually accepting applications when your proposal is written. A closed grant is not savings. If someone subtracts a rebate you cannot apply for, ask them to put the price back.",
+          "The December 2026 status of each program is in [Alberta solar rebates and grants, December 2026](/alberta-solar-rebates). Export rate plans are compared in [Solar Club and seasonal solar plans compared](/solar-club-alberta). The property-tax loan is explained in [how Calgary CEIP solar financing works](/ceip-solar-calgary).",
           "The practical local incentive is the one already in the regulation: you use your own production first, and you are credited for what you export, on the terms your retailer publishes. That is worth modelling. It is not worth inflating.",
         ],
       },
@@ -168,6 +169,7 @@ export const guides = {
           "Calgary is among the sunnier cities in Canada. Environment and Climate Change Canada's climate normals put bright sunshine at the airport at well over 2,300 hours in a typical year. That is a weather statistic, not a production guarantee. It does explain why a clear residential roof here can do useful work for a house, including in the shoulder seasons when the days are still long and the air is cool. Modules are more efficient when they are cold. Summer heat trims that efficiency a little, which is one reason a Calgary roof is not modelled like a desert array and not modelled like a coastal climate either.",
           "The number net0 plans with, before a site-specific scan, is about 1,100 to 1,300 kilowatt-hours per installed kilowatt per year for an unshaded southern Alberta roof. The midpoint, 1,200, is an estimate. Shade from a neighbour's spruce, a dormer, or a roof that faces mostly east and west will come in lower. The scan exists so the proposal uses your roof instead of the city average.",
           "Most of the houses we design for are in Calgary, with surrounding communities on the same production climate. If you are comparing companies, the [guide to Calgary solar companies](/calgary-solar-companies) is the checklist. If you are comparing dollars, start with [solar panel cost in Calgary](/solar-panel-cost-calgary).",
+          "Permit and program differences for the two largest nearby towns are in [solar panels in Airdrie](/solar-panels-airdrie) and [solar panels in Okotoks](/solar-panels-okotoks).",
         ],
       },
       {
@@ -175,6 +177,7 @@ export const guides = {
         heading: "What a residential system is actually made of",
         paragraphs: [
           "A grid-tied house system is modules, something to hold them to the roof, something to turn DC into AC, and a way to see whether it is working. net0 specifies all-black high-efficiency modules, microinverters so each panel produces on its own, and monitoring you can actually open. A battery is a separate decision. It stores energy. It does not make the roof bigger.",
+          "Read [whether a home battery is worth it in Alberta](/solar-battery-storage-alberta).",
           "Module wattage moves every year. A modern residential module is often in the mid-400-watt class. The count of modules matters less than the kilowatts that fit on the unshaded roof and the kilowatt-hours your bill says you use. A pretty full roof that is badly shaded will lose to a smaller roof with a clear southern pitch.",
           "Microinverters cost more than a single string inverter and they earn that difference on roofs with more than one direction, or with shade that crosses during the day. If one module is covered, the others stay at work. String inverters are a reasonable design on a single clear face. The proposal should say which one you are getting and why, in a sentence a non-specialist can check.",
         ],
@@ -185,6 +188,7 @@ export const guides = {
         paragraphs: [
           "A common detached home in Calgary lands around 7 to 10 kilowatts if the roof and the electrical panel allow it, and smaller if the bill is small or the roof is broken into little faces. Five kilowatts is a real system for a smaller load. Ten kilowatts is not a mansion-only size when the roof is simple and the use is high. Commercial roofs are a different conversation: more metal, different interconnection rules, and a load shape that may favour daytime production even more than a house does. net0's residential work is the core of this site. A business roof can still start with the same scan.",
           "Sizing to 100 percent of annual use is not always the right target. Export credits, roof limits, and the electrical panel all cap the sensible size. A system that covers a large share of the year, with a plan for the rest, is often a better buy than a system that is oversized for a credit rate nobody will put in writing.",
+          "How those credits are calculated is in [net metering in Alberta](/net-metering-alberta).",
         ],
       },
       {
@@ -201,6 +205,7 @@ export const guides = {
         paragraphs: [
           "The title people search for is hail-ready solar panels. The honest version is more specific. Most modules sold for roofs are tested to an IEC 61215 hail impact: a 25 millimetre ice ball at about 23 metres per second. That test is a floor, not a description of every storm that crosses the hail belt north and northeast of the city, or the storms that hit Calgary itself. Severe hail can crack glass. A higher published impact rating, a module the manufacturer will document, and a mounting layout that does not create its own stress are the practical responses.",
           "Insurance is part of the specification. Ask your insurer how rooftop solar is treated before you sign, and ask the installer what they have replaced after hail, in plain language. 'Hail-proof' is not a specification. A datasheet with an impact rating is. net0 will match the module to the roof and to what the manufacturer publishes. We will not tell you a residential array cannot be damaged.",
+          "Ratings, claims, and what a storm can still do are in [solar panels and hail: ratings and insurance](/solar-panels-hail-alberta).",
         ],
       },
       {
@@ -209,6 +214,7 @@ export const guides = {
         paragraphs: [
           "Winter days are short. A dark, tilted module sheds snow better than a flat skylight, and production returns once the glass is clear. Some snow sits. Some winters bury a low-pitch roof for days. That loss is already inside a yearly 1,100 to 1,300 kWh per kW estimate for this climate. It is not a surprise that appears in December and voids the model. What does surprise people is how much of the year's energy arrives from March through September, and how useful a cold, bright April afternoon is.",
           "You do not need to climb a Calgary roof to sweep snow for the system to make sense. If a particular storm leaves a thick crust, the monitoring will show a flat day and the yearly total still carries it. The monitoring is also how you notice a module that did not come back after the snow left, which is a service question rather than a weather question.",
+          "Month-by-month output is in [Calgary winter solar production by month](/solar-panels-winter-calgary).",
         ],
       },
       {
@@ -284,6 +290,7 @@ export const guides = {
         paragraphs: [
           "In Calgary the usual path is a site-specific electrical design, an electrical permit through the City of Calgary, and an interconnection application with the wires owner. For most addresses inside the city that wires owner is ENMAX Power. Your electricity retailer is a separate company, even when the name on the bill looks similar, and the retailer is who credits exported energy. Outside the city, a different municipality may issue the permit, and FortisAlberta is the wires owner in much of the surrounding area. The proposal should name the authority for your address rather than assuming every postal code works the same way.",
           "Alberta's Micro-generation Regulation is the framework that lets a home generate for its own use and export the surplus. A typical house is well inside the small micro-generation category. The paperwork is not optional, and the system should not be turned on for regular operation until the inspection and the utility have said it may. net0 includes that paperwork in the install. You should still see the permit and the application, not a promise that 'the office handles it' with nothing to show.",
+          "A plain-language walkthrough is in [how Alberta micro-generation credits work](/net-metering-alberta).",
           "Timelines for permits and interconnection are measured in weeks more often than in days, and they are not something an installer fully controls. A crew can be ready before the approval is. The honest schedule is the one that includes that wait.",
         ],
       },

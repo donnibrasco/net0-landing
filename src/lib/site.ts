@@ -1,3 +1,5 @@
+import { seoArticleSlugs, type SeoArticlePath } from "./seo-article-paths";
+
 /**
  * Single source for the public brand and contact details.
  * Header, footer, contact blocks, and structured data all read from here.
@@ -45,6 +47,7 @@ export type AppPath =
   | "/whole-house-water-filter-calgary"
   | "/spray-foam-insulation-calgary"
   | "/heat-pump-grants-alberta"
+  | SeoArticlePath
   | "/privacy"
   | "/terms";
 
@@ -62,6 +65,7 @@ const appPaths = new Set<string>([
   "/whole-house-water-filter-calgary",
   "/spray-foam-insulation-calgary",
   "/heat-pump-grants-alberta",
+  ...seoArticleSlugs.map((slug) => `/${slug}`),
   "/privacy",
   "/terms",
 ]);
