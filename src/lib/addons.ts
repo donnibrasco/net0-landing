@@ -229,6 +229,7 @@ export const addons = {
         heading: "Rebates, electrical work, and the quote",
         paragraphs: [
           "Do not count a rebate as part of the price. Heat-pump programs in Canada have opened, paused, and changed their rules. net0 will only apply one you can submit when the quote is written. A brochure from last year is not savings.",
+          "See [Alberta heat pump grants and rebates, December 2026](/heat-pump-grants-alberta).",
           "The electrical panel matters. A heat pump, a solar inverter, an air conditioner, and a charger can all want space the panel does not have. If a panel upgrade is required, it is its own line. The [solar cost guide](/solar-panel-cost-calgary) treats panel upgrades the same way. Hiding that cost inside “the heat pump” makes both numbers useless.",
           "The quote should name the outdoor and indoor equipment, the backup heat, what happens to the old furnace and air conditioner, who pulls the electrical and gas permits if gas work is involved, and who commissions the system. A price without those sentences is not ready to sign.",
         ],

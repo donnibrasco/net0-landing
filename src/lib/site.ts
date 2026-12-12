@@ -44,6 +44,7 @@ export type AppPath =
   | "/air-conditioning-calgary"
   | "/whole-house-water-filter-calgary"
   | "/spray-foam-insulation-calgary"
+  | "/heat-pump-grants-alberta"
   | "/privacy"
   | "/terms";
 
@@ -60,6 +61,7 @@ const appPaths = new Set<string>([
   "/air-conditioning-calgary",
   "/whole-house-water-filter-calgary",
   "/spray-foam-insulation-calgary",
+  "/heat-pump-grants-alberta",
   "/privacy",
   "/terms",
 ]);

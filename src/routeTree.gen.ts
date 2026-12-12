@@ -14,6 +14,7 @@ import { Route as AirConditioningCalgaryRouteImport } from './routes/air-conditi
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CalgarySolarCompaniesRouteImport } from './routes/calgary-solar-companies'
 import { Route as HeatPumpCalgaryRouteImport } from './routes/heat-pump-calgary'
+import { Route as HeatPumpGrantsAlbertaRouteImport } from './routes/heat-pump-grants-alberta'
 import { Route as PermanentChristmasLightsCalgaryRouteImport } from './routes/permanent-christmas-lights-calgary'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SolarPanelCostCalgaryRouteImport } from './routes/solar-panel-cost-calgary'
@@ -48,6 +49,11 @@ const CalgarySolarCompaniesRoute = CalgarySolarCompaniesRouteImport.update({
 const HeatPumpCalgaryRoute = HeatPumpCalgaryRouteImport.update({
   id: '/heat-pump-calgary',
   path: '/heat-pump-calgary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HeatPumpGrantsAlbertaRoute = HeatPumpGrantsAlbertaRouteImport.update({
+  id: '/heat-pump-grants-alberta',
+  path: '/heat-pump-grants-alberta',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PermanentChristmasLightsCalgaryRoute =
@@ -112,6 +118,7 @@ export interface FileRoutesByFullPath {
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
+  '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
@@ -129,6 +136,7 @@ export interface FileRoutesByTo {
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
+  '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
@@ -147,6 +155,7 @@ export interface FileRoutesById {
   '/blog': typeof BlogRoute
   '/calgary-solar-companies': typeof CalgarySolarCompaniesRoute
   '/heat-pump-calgary': typeof HeatPumpCalgaryRoute
+  '/heat-pump-grants-alberta': typeof HeatPumpGrantsAlbertaRoute
   '/permanent-christmas-lights-calgary': typeof PermanentChristmasLightsCalgaryRoute
   '/privacy': typeof PrivacyRoute
   '/solar-panel-cost-calgary': typeof SolarPanelCostCalgaryRoute
@@ -166,6 +175,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
+    | '/heat-pump-grants-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
     | '/solar-panel-cost-calgary'
@@ -183,6 +193,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
+    | '/heat-pump-grants-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
     | '/solar-panel-cost-calgary'
@@ -200,6 +211,7 @@ export interface FileRouteTypes {
     | '/blog'
     | '/calgary-solar-companies'
     | '/heat-pump-calgary'
+    | '/heat-pump-grants-alberta'
     | '/permanent-christmas-lights-calgary'
     | '/privacy'
     | '/solar-panel-cost-calgary'
@@ -218,6 +230,7 @@ export interface RootRouteChildren {
   BlogRoute: typeof BlogRoute
   CalgarySolarCompaniesRoute: typeof CalgarySolarCompaniesRoute
   HeatPumpCalgaryRoute: typeof HeatPumpCalgaryRoute
+  HeatPumpGrantsAlbertaRoute: typeof HeatPumpGrantsAlbertaRoute
   PermanentChristmasLightsCalgaryRoute: typeof PermanentChristmasLightsCalgaryRoute
   PrivacyRoute: typeof PrivacyRoute
   SolarPanelCostCalgaryRoute: typeof SolarPanelCostCalgaryRoute
@@ -265,6 +278,13 @@ declare module '@tanstack/react-router' {
       path: '/heat-pump-calgary'
       fullPath: '/heat-pump-calgary'
       preLoaderRoute: typeof HeatPumpCalgaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/heat-pump-grants-alberta': {
+      id: '/heat-pump-grants-alberta'
+      path: '/heat-pump-grants-alberta'
+      fullPath: '/heat-pump-grants-alberta'
+      preLoaderRoute: typeof HeatPumpGrantsAlbertaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/permanent-christmas-lights-calgary': {
@@ -346,6 +366,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogRoute: BlogRoute,
   CalgarySolarCompaniesRoute: CalgarySolarCompaniesRoute,
   HeatPumpCalgaryRoute: HeatPumpCalgaryRoute,
+  HeatPumpGrantsAlbertaRoute: HeatPumpGrantsAlbertaRoute,
   PermanentChristmasLightsCalgaryRoute: PermanentChristmasLightsCalgaryRoute,
   PrivacyRoute: PrivacyRoute,
   SolarPanelCostCalgaryRoute: SolarPanelCostCalgaryRoute,
