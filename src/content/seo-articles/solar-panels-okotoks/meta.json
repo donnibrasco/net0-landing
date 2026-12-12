@@ -1,0 +1,145 @@
+{
+  "slug": "solar-panels-okotoks",
+  "canonical_url": "https://gonet0.ca/solar-panels-okotoks",
+  "alt_path_note": "Existing blog posts live at /blog/<slug> (e.g. /blog/alberta-ai-data-centers-energy-costs); service pages live at the root. If published under /blog/, update canonical_url, og url and jsonld url/@id to match.",
+  "h1": "Solar Panels in Okotoks: Permits, CEIP and Local Solar History",
+  "title": "Solar Panels in Okotoks: Permits & CEIP (2026) | net0",
+  "title_chars": 53,
+  "description": "Solar in Okotoks: Town electrical permit and installer letter, FortisAlberta, the 3% CEIP waitlist, and what Drake Landing's end means. Dec 2026.",
+  "description_chars": 145,
+  "og": {
+    "title": "Solar Panels in Okotoks: Permits, CEIP and Local Solar History",
+    "description": "Okotoks solar: about 1,292 kWh/kW a year, Town permit rules, FortisAlberta, a 3% CEIP waitlist, and the Drake Landing story.",
+    "url": "https://gonet0.ca/solar-panels-okotoks",
+    "type": "article",
+    "image": "https://gonet0.ca/og.jpg",
+    "site_name": "net0"
+  },
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "internal_links": [
+    {
+      "anchor": "Solar Club and seasonal plans",
+      "href": "/solar-club-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "how net metering works in Alberta",
+      "href": "/net-metering-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "CEIP solar financing in Calgary",
+      "href": "/ceip-solar-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Alberta solar rebates and grants",
+      "href": "/alberta-solar-rebates",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "solar installation in Calgary",
+      "href": "/solar-panel-installation-calgary",
+      "placed_in_article": true
+    }
+  ],
+  "inbound_links_to_add": [
+    {
+      "from": "/solar-panels-calgary",
+      "anchor": "solar panels in Okotoks",
+      "href": "/solar-panels-okotoks"
+    },
+    {
+      "from": "/",
+      "anchor": "Okotoks",
+      "href": "/solar-panels-okotoks"
+    }
+  ],
+  "sitemap_add": "https://gonet0.ca/solar-panels-okotoks",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Solar Panels in Okotoks: Permits, CEIP and Local Solar History",
+      "description": "Solar in Okotoks: Town electrical permit and installer letter, FortisAlberta, the 3% CEIP waitlist, and what Drake Landing's end means. Dec 2026.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gonet0.ca/solar-panels-okotoks"
+      },
+      "url": "https://gonet0.ca/solar-panels-okotoks",
+      "image": "https://gonet0.ca/og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gonet0.ca/og.jpg"
+        }
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a permit for solar panels in Okotoks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the Town of Okotoks requires an electrical permit for solar photovoltaic systems. Before final inspection, the installer must also submit a dated, signed letter confirming the work matches the submitted documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Okotoks CEIP available for solar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Okotoks CEIP covers solar, but it is at capacity. New pre-qualification submissions go on a first-come, first-served waitlist. The current rate is 3% over up to 20 years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who connects solar panels in Okotoks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "FortisAlberta, the local wire owner, reviews micro-generation applications and installs the meter in Okotoks. Your electricity retailer credits the power you export."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much solar energy does Okotoks get?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 1,292 kWh per installed kW per year for a south-facing system at latitude tilt, according to Natural Resources Canada's data. That's on par with Calgary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happened to the Drake Landing Solar Community?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drake Landing began decommissioning in 2024, and most of its 52 homes were converted to gas furnaces. Its seasonal solar heating system had met more than 90% of space heating needs but began deteriorating in 2020, and repairs proved unaffordable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Drake Landing outcome mean rooftop solar doesn't work in Okotoks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, Drake Landing used a shared solar thermal heating system, not rooftop solar electric panels. Each rooftop PV system stands alone, with its own panels, inverter and meter."
+          }
+        }
+      ]
+    }
+  ]
+}

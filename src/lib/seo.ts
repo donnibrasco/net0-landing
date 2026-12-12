@@ -1,6 +1,7 @@
 import type { JSX } from "react";
 
 import { articles } from "./articles";
+import { seoArticleLastmod } from "./seo-article-paths";
 import { addonNav, guideNav, site, absoluteUrl, addressLine, mapsHref } from "./site";
 
 type JsonLd = Record<string, unknown>;
@@ -15,6 +16,7 @@ const siteUpdatedOn = "2026-11-28";
 /** Root articles that are not under /blog. */
 const pageUpdatedOn: Record<string, string> = {
   "/heat-pump-grants-alberta": "2026-12-12",
+  ...seoArticleLastmod,
 };
 
 function areaServed(): JsonLd[] {
@@ -192,6 +194,7 @@ export function indexablePaths(): string[] {
     ...guideNav.map((item) => item.to),
     ...addonNav.map((item) => item.to),
     "/heat-pump-grants-alberta",
+    ...Object.keys(seoArticleLastmod),
     "/blog",
     ...articles.map((article) => `/blog/${article.slug}`),
     "/privacy",

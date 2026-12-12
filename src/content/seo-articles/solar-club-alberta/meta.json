@@ -1,0 +1,130 @@
+{
+  "slug": "solar-club-alberta",
+  "canonical_url": "https://gonet0.ca/solar-club-alberta",
+  "alt_path_note": "Existing blog posts live at /blog/<slug> (e.g. /blog/alberta-ai-data-centers-energy-costs); service pages live at the root. If published under /blog/, update canonical_url, og url and jsonld url/@id to match.",
+  "h1": "Solar Club Alberta and Other Solar Electricity Plans: Which Pays Best?",
+  "title": "Solar Club Alberta vs Other Solar Plans (2026) | net0",
+  "title_chars": 53,
+  "description": "Solar Club pays 40¢/kWh on its HI rate, but it applies to imports too. Compare Solar Club, PowerBill and ENMAX seasonal solar plans, checked Dec 2026.",
+  "description_chars": 150,
+  "og": {
+    "title": "Solar Club Alberta and Other Solar Electricity Plans: Which Pays Best?",
+    "description": "40¢ HI, 5.45¢ LO, and the same rate on imports and exports. How Alberta seasonal solar plans compare and when to switch.",
+    "url": "https://gonet0.ca/solar-club-alberta",
+    "type": "article",
+    "image": "https://gonet0.ca/og.jpg",
+    "site_name": "net0"
+  },
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "internal_links": [
+    {
+      "anchor": "how net metering works in Alberta",
+      "href": "/net-metering-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Calgary solar cost guide",
+      "href": "/solar-panel-cost-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "home battery storage in Alberta",
+      "href": "/solar-battery-storage-alberta",
+      "placed_in_article": true
+    }
+  ],
+  "inbound_links_to_add": [
+    {
+      "from": "/solar-panel-cost-calgary",
+      "anchor": "Solar Club and seasonal solar plans compared",
+      "href": "/solar-club-alberta"
+    }
+  ],
+  "sitemap_add": "https://gonet0.ca/solar-club-alberta",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Solar Club Alberta and Other Solar Electricity Plans: Which Pays Best?",
+      "description": "Solar Club pays 40¢/kWh on its HI rate, but it applies to imports too. Compare Solar Club, PowerBill and ENMAX seasonal solar plans, checked Dec 2026.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gonet0.ca/solar-club-alberta"
+      },
+      "url": "https://gonet0.ca/solar-club-alberta",
+      "image": "https://gonet0.ca/og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gonet0.ca/og.jpg"
+        }
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Solar Club in Alberta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solar Club is a solar loyalty program, sold through participating Alberta retailers, with two rates you switch between. Its HI rate is 40.00 cents/kWh and its LO rate is 5.45 cents/kWh as of December 12, 2026. Members also get 3% cash back on electricity and natural gas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Solar Club worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solar Club is usually worth it if your home exports more than it imports in summer. The active rate applies to both imports and exports, so heavy summer imports at 40 cents can cancel the gain. Check your monthly import and export kWh before committing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I switch to the high rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Switch to the high rate when your monthly exports start to exceed your imports, typically in spring. Switch back when imports overtake exports in fall. Solar Club lets you backdate a switch to your last meter read."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the high rate apply to the electricity I buy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on seasonal solar plans the active rate applies to both imports and exports. PowerBill and ENMAX both state this on their plan pages. That's why switching back to the low rate for winter matters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What's the best electricity plan for solar in Calgary?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The best plan is the one whose rates match your own import and export pattern. Solar Club and PowerBill both pay 40 cents in their high season; ENMAX's Easymax Seasonal Solar pays 35 cents. Compare admin fees, terms and exit fees too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I join Solar Club before my panels are installed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Solar Club offers a Pre-Solar Rate to homeowners with a signed solar installation contract. You become eligible for the full program once your wire owner registers your site as a micro-generator."
+          }
+        }
+      ]
+    }
+  ]
+}

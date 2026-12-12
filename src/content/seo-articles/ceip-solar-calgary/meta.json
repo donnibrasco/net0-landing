@@ -1,0 +1,153 @@
+{
+  "slug": "ceip-solar-calgary",
+  "canonical_url": "https://gonet0.ca/ceip-solar-calgary",
+  "alt_path_note": "Existing blog posts live at /blog/<slug> (e.g. /blog/alberta-ai-data-centers-energy-costs); service pages live at the root. If published under /blog/, update canonical_url, og url and jsonld url/@id to match.",
+  "h1": "CEIP Solar Financing in Calgary: How It Works and Who Qualifies",
+  "title": "CEIP Solar Financing in Calgary (2026 Guide) | net0",
+  "title_chars": 51,
+  "description": "Calgary CEIP lends up to $50,000 for solar at an est. 6.00-6.10%, repaid on your tax bill. Eligibility, steps and the Jan 26, 2027 intake explained.",
+  "description_chars": 148,
+  "og": {
+    "title": "CEIP Solar Financing in Calgary: How It Works and Who Qualifies",
+    "description": "A loan, not a rebate: up to $50,000, est. 6.00-6.10%, up to 20 years. Who qualifies and how to be ready for the Jan 26, 2027 intake.",
+    "url": "https://gonet0.ca/ceip-solar-calgary",
+    "type": "article",
+    "image": "https://gonet0.ca/og.jpg",
+    "site_name": "net0"
+  },
+  "published": "2026-12-12",
+  "modified": "2026-12-12",
+  "internal_links": [
+    {
+      "anchor": "how net metering works in Alberta",
+      "href": "/net-metering-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Solar Club and seasonal solar plans",
+      "href": "/solar-club-alberta",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "heat pump",
+      "href": "/heat-pump-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Calgary solar cost guide",
+      "href": "/solar-panel-cost-calgary",
+      "placed_in_article": true
+    },
+    {
+      "anchor": "Alberta solar rebates and grants",
+      "href": "/alberta-solar-rebates",
+      "placed_in_article": true
+    }
+  ],
+  "inbound_links_to_add": [
+    {
+      "from": "/solar-panel-cost-calgary",
+      "anchor": "how Calgary CEIP solar financing works",
+      "href": "/ceip-solar-calgary"
+    },
+    {
+      "from": "/heat-pump-calgary",
+      "anchor": "CEIP financing in Calgary",
+      "href": "/ceip-solar-calgary"
+    }
+  ],
+  "sitemap_add": "https://gonet0.ca/ceip-solar-calgary",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "CEIP Solar Financing in Calgary: How It Works and Who Qualifies",
+      "description": "Calgary CEIP lends up to $50,000 for solar at an est. 6.00-6.10%, repaid on your tax bill. Eligibility, steps and the Jan 26, 2027 intake explained.",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://gonet0.ca/ceip-solar-calgary"
+      },
+      "url": "https://gonet0.ca/ceip-solar-calgary",
+      "image": "https://gonet0.ca/og.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "net0",
+        "url": "https://gonet0.ca",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://gonet0.ca/og.jpg"
+        }
+      },
+      "inLanguage": "en-CA"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is CEIP open in Calgary right now?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, Calgary's residential CEIP is closed as of December 12, 2026. Alberta Municipalities lists the next intake as January 26, 2027. The City offers email updates on its CEIP page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is CEIP a grant or a loan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CEIP is a loan, not a grant. The City of Calgary says you must pay back all the funding you borrow, through your property tax bill, over up to 20 years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What interest rate does Calgary CEIP charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The City estimates 6.00% to 6.10%, fixed when you sign your agreement. The final rate could be higher or lower depending on market rates at signing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start my solar install and apply for CEIP later?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, work started before approval is not eligible. You must apply, be approved and sign a Clean Energy Improvement Agreement before any work begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to CEIP if I sell my house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can pay off the balance with no penalty, or disclose it and transfer it to the buyer. The financing is tied to the property, not the owner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a special contractor for CEIP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, CEIP projects must use a CEIP Qualified Contractor listed in Alberta Municipalities' directory. Check the directory before you sign any quote you plan to finance through CEIP."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can CEIP pay for a solar battery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but only alongside new CEIP-financed grid-tied solar in Calgary. The battery must be new lithium-ion, CSA certified, with at least a 10-year warranty guaranteeing 60% or more of capacity."
+          }
+        }
+      ]
+    }
+  ]
+}

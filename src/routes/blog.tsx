@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 import { articles } from "@/lib/articles";
 import { heatPumpGrantsPage } from "@/lib/heat-pump-grants-alberta";
+import { seoArticles } from "@/lib/seo-articles";
 import { pageHead } from "@/lib/seo";
 
 const blogTitle = "Insights — net0 Energy";
@@ -88,6 +89,21 @@ function BlogIndex() {
                 description={heatPumpGrantsPage.description}
               />
             </Link>
+            {seoArticles.map((article) => (
+              <Link
+                key={article.slug}
+                to={article.path}
+                className="group grid gap-6 bg-background p-8 transition-colors hover:bg-card sm:grid-cols-[1fr_auto] sm:items-center sm:p-10"
+              >
+                <InsightCardBody
+                  category={article.cardCategory}
+                  date={article.cardDate}
+                  readTime={article.cardReadTime}
+                  title={article.cardTitle}
+                  description={article.description}
+                />
+              </Link>
+            ))}
             {articles.map((article) => (
               <Link
                 key={article.slug}
